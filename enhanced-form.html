@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Form</title>
+    <head>
+        <body>
+            <section>
+                <dl>
+                    <dt>form name</dt>
+                    <dd>enhanced-form</dd>
+                    <dt>description</dt>
+                    <dd>this form collects user information includig name, email, and Age </dd> 
+                    <dt>fields</dt>  
+                    <dd>
+                        <ul>
+                            <li>Name: a required text field.</li>
+                            <li>email:a required email field.</li>
+                            <li>age: an optional number field.</li>
+                        </ul> 
+                    </dd>
+                </dl>
+            </section>
+            <section>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Field</th>
+                            <th>Type</th>
+                            <th>Required</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Name</td>
+                            <td>Text</td>
+                            <td>Yes</td>
+                        </tr>
+                        <tr>
+                            <td>Email</td>
+                            <td>Email</td>
+                            <td>Yes</td>
+                        </tr>
+                        <tr>
+                            <td>Age</td>
+                            <td>Number</td>
+                            <td>No</td>
+                        </tr>
+                        <tbody>
+                       <table>
+                        <section>
+                        </section>
+                        <video controls>
+                            <source src="form-tutorial.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <section>
+                            <audio control>
+                                <source src="form-instructions.mp3" type="audio/mpeg">
+                                Your browser does not support the audio element.
+                            </audio>
+                            <h1>enhanced-form</h1>
+                <form action="/submit" method="post">
+                         <label  for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required><br><br>
+
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age"><br><br>
+
+                    <input type="submit" value="Submit">
+                </form>
+        </body>
+    </head>
